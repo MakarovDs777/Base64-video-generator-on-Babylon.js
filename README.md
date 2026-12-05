@@ -7,3 +7,5 @@
 [Base64 video generator on Babylon.js (Version 1 - More videos) | Babylon.js Playground](https://playground.babylonjs.com/#ZYT26F#1)
 
 [Base64 video generator on Babylon.js (Version 2 - More videos in one plane) | Babylon.js Playground](https://playground.babylonjs.com/#3MVJ6L#1)
+
+[Base64 video generator on Babylon.js (Version 3 - The video player has all the GUI elements in the plane itself) | Babylon.js Playground](https://playground.babylonjs.com/#QP4IBN)
