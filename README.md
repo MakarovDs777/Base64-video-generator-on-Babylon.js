@@ -11,3 +11,5 @@
 [Base64 video generator on Babylon.js (Version 3 - The video player has all the GUI elements in the plane itself) | Babylon.js Playground](https://playground.babylonjs.com/#QP4IBN)
 
 [Base64 video generator on Babylon.js (Version 4 - The more videos player has all the GUI elements in the plane itself) | Babylon.js Playground](https://playground.babylonjs.com/#MQHHBD)
+
+[Base64 video generator on Babylon.js (Version 5 - One video player is built into the window) | Babylon.js Playground](https://playground.babylonjs.com/#URGIPU)
