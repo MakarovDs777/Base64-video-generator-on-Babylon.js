@@ -14,4 +14,4 @@
 
 [Base64 video generator on Babylon.js (Version 5 - One video player is built into the window) | Babylon.js Playground](https://playground.babylonjs.com/#URGIPU)
 
-[Base64 video generator on Babylon.js (Version 6 - More videos player is built into the window) | Babylon.js Playground](https://playground.babylonjs.com/#R7L4UK#1)
+[Base64 video generator on Babylon.js (Version 6 - More videos player is built into the window) | Babylon.js Playground](https://playground.babylonjs.com/#R7L4UK#2)
